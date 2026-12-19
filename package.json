@@ -1,0 +1,16 @@
+{
+  "name": "bignum-arith-lab",
+  "version": "1.0.0",
+  "description": "Arbitrary precision integer arithmetic from first principles in zero dependency JavaScript.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "bigcalc": "bin/bigcalc.js" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node bench/bench.js",
+    "pi": "node examples/pi.js 10000",
+    "mersenne": "node examples/mersenne.js 2300"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
